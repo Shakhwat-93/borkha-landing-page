@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexova - Checkout</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Essential WP/WooCommerce Styles (Preserved) -->
+    <link rel="stylesheet" id="woocommerce-layout-css" href="css/woocommerce-layout.css" media="all">
+    <link rel="stylesheet" id="woocommerce-smallscreen-css" href="css/woocommerce-smallscreen.css"
+        media="only screen and (max-width: 768px)">
+    <link rel="stylesheet" id="woocommerce-general-css" href="css/woocommerce.css" media="all">
+
+    <!-- Custom Premium Styles -->
+    <link rel="stylesheet" href="css/premium-style.css">
+
+    <!-- Essential Scripts -->
+    <script src="js/jquery.min.js"></script>
+</head>
+
+<body class="premium-sales-page">
+
+    <!-- Navigation -->
+    <nav class="premium-nav">
+        <div class="container">
+            <div class="nav-brand">NEXOVA</div>
+            <a href="index.html" class="nav-cta"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section" style="min-height: 100vh; padding-top: 40px;">
+        <div class="container">
+            <div class="checkout-wrapper reveal-on-scroll">
+                <div class="checkout-header text-center">
+                    <h2>অর্ডার কনফার্ম করুন</h2>
+                    <p>আপনার নাম, ঠিকানা ও মোবাইল নাম্বার দিয়ে নিচের ফর্মটি পূরণ করুন</p>
+                </div>
+
+                <div class="custom-checkout-form-container">
+
+                    <div class="woocommerce">
+                        <form name="checkout" method="post" class="checkout woocommerce-checkout"
+                            id="nexova-checkout-form" action="https://allbalazy.com/checkout/"
+                            enctype="multipart/form-data">
+
+                            <!-- Product Selection -->
+                            <div class="wcf-product-option-wrap wcf-yp-skin-classic wcf-product-option-before-customer">
+                                <h3 id="your_products_heading"> প্যাকেজ সিলেক্ট করুন </h3>
+                                <div class="wcf-qty-options">
+                                    <!-- Product 1 -->
+                                    <div class="wcf-qty-row wcf-qty-row-50 selected-row"
+                                        data-options='{"product_id":50,"variation_id":0,"type":"simple","unique_id":"vtdizkwf","mode":"quantity","highlight_text":"","quantity":"1","default_quantity":1,"original_price":"2800","discounted_price":"","total_discounted_price":"","currency":"৳","cart_item_key":"a5c4a298d51d9bb453c0330709c5974e"}'>
+                                        <div class="wcf-item">
+                                            <div class="wcf-item-selector wcf-item-single-sel">
+                                                <input class="wcf-single-sel" type="radio" id="wcf-item-product-50"
+                                                    name="wcf-single-sel" value="50" checked="">
+                                                <label class="wcf-item-product-label" for="wcf-item-product-50"></label>
+                                            </div>
+                                            <div class="wcf-item-image"><img width="300" height="300"
+                                                    src="images/WhatsApp-Image-2025-09-12-at-10.55.40-PM-300x300.jpeg"
+                                                    alt="লুবাবা ফুল সেট"></div>
+                                            <div class="wcf-item-all-text">
+                                                <div class="wcf-item-wrap">
+                                                    <span class="wcf-display-title">লুবাবা ফুল সেট</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="wcf-price">
+                                            <div class="wcf-display-price wcf-field-label"><span
+                                                    class="woocommerce-Price-amount amount">2,800.00<span
+                                                        class="woocommerce-Price-currencySymbol">৳</span></span></div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Product 2 -->
+                                    <div class="wcf-qty-row wcf-qty-row-49 "
+                                        data-options='{"product_id":49,"variation_id":0,"type":"simple","unique_id":"nf3ky5vy","mode":"quantity","highlight_text":"","quantity":"1","default_quantity":1,"original_price":"1500","discounted_price":"","total_discounted_price":"","currency":"৳"}'>
+                                        <div class="wcf-item">
+                                            <div class="wcf-item-selector wcf-item-single-sel">
+                                                <input class="wcf-single-sel" type="radio" id="wcf-item-product-49"
+                                                    name="wcf-single-sel" value="49">
+                                                <label class="wcf-item-product-label" for="wcf-item-product-49"></label>
+                                            </div>
+                                            <div class="wcf-item-image"><img width="300" height="300"
+                                                    src="images/WhatsApp-Image-2025-09-12-at-10.49.42-PM-300x300.jpeg"
+                                                    alt="হিজাব নিকাব"></div>
+                                            <div class="wcf-item-all-text">
+                                                <div class="wcf-item-wrap">
+                                                    <span class="wcf-display-title">হিজাব নিকাব</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="wcf-price">
+                                            <div class="wcf-display-price wcf-field-label"><span
+                                                    class="woocommerce-Price-amount amount">1,500.00<span
+                                                        class="woocommerce-Price-currencySymbol">৳</span></span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Customer Details -->
+                            <div class="wcf-col2-set col2-set" id="customer_details">
+                                <div class="wcf-col-1 col-1">
+                                    <div class="woocommerce-billing-fields">
+                                        <h3>আপনার তথ্য দিন</h3>
+                                        <div class="woocommerce-billing-fields__field-wrapper">
+
+                                            <!-- Size Selector -->
+                                            <p class="form-row form-row-wide wcf-column-100 wcf-input-radio-field-wrapper validate-required"
+                                                id="billing_as_field">
+                                                <label class="input-radio required_field">বোরখার সাইজ চয়েজ করুন <span
+                                                        class="required">*</span></label>
+                                                <span class="woocommerce-input-wrapper size-options">
+                                                    <input type="radio" class="input-radio" value="48" name="billing_as"
+                                                        id="billing_as_48"><label for="billing_as_48"
+                                                        class="radio-card">48</label>
+                                                    <input type="radio" class="input-radio" value="50" name="billing_as"
+                                                        id="billing_as_50"><label for="billing_as_50"
+                                                        class="radio-card">50</label>
+                                                    <input type="radio" class="input-radio" value="52" name="billing_as"
+                                                        id="billing_as_52"><label for="billing_as_52"
+                                                        class="radio-card">52</label>
+                                                    <input type="radio" class="input-radio" value="54" name="billing_as"
+                                                        id="billing_as_54"><label for="billing_as_54"
+                                                        class="radio-card">54</label>
+                                                    <input type="radio" class="input-radio" value="56" name="billing_as"
+                                                        id="billing_as_56"><label for="billing_as_56"
+                                                        class="radio-card">56</label>
+                                                    <input type="radio" class="input-radio" value="58" name="billing_as"
+                                                        id="billing_as_58"><label for="billing_as_58"
+                                                        class="radio-card">58</label>
+                                                    <input type="radio" class="input-radio" value="60" name="billing_as"
+                                                        id="billing_as_60"><label for="billing_as_60"
+                                                        class="radio-card">60</label>
+                                                </span>
+                                            </p>
+
+                                            <p class="form-row form-row-first wcf-column-100 validate-required"
+                                                id="billing_first_name_field">
+                                                <label for="billing_first_name" class="">আপনার নাম <span
+                                                        class="required">*</span></label>
+                                                <span class="woocommerce-input-wrapper"><input type="text"
+                                                        class="input-text" name="billing_first_name"
+                                                        id="billing_first_name" placeholder="এখানে আপনার নাম লিখুন"
+                                                        autocomplete="given-name" required></span>
+                                            </p>
+                                            <p class="form-row form-row-wide address-field wcf-column-100 validate-required"
+                                                id="billing_address_1_field">
+                                                <label for="billing_address_1" class="">আপনার ঠিকানা <span
+                                                        class="required">*</span></label>
+                                                <span class="woocommerce-input-wrapper"><input type="text"
+                                                        class="input-text" name="billing_address_1"
+                                                        id="billing_address_1" placeholder="বাসা নং, রোড নং, এলাকা"
+                                                        autocomplete="address-line1" required></span>
+                                            </p>
+                                            <p class="form-row form-row-wide wcf-column-100 validate-required validate-phone"
+                                                id="billing_phone_field">
+                                                <label for="billing_phone" class="">মোবাইল নাম্বার <span
+                                                        class="required">*</span></label>
+                                                <span class="woocommerce-input-wrapper"><input type="tel"
+                                                        class="input-text" name="billing_phone" id="billing_phone"
+                                                        placeholder="017xxxxxxxx" autocomplete="tel" required></span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Hidden Inputs & Shipping -->
+                            <input type="hidden" name="_wcf_flow_id" value="363">
+                            <input type="hidden" name="_wcf_checkout_id" value="364">
+
+                            <div class="wcf-customer-shipping">
+                                <h3 class="wcf-shipping-methods-title">ডেলিভারি এরিয়া সিলেক্ট করুন</h3>
+                                <ul id="shipping_method" class="woocommerce-shipping-methods">
+                                    <li>
+                                        <input type="radio" name="shipping_method[0]" data-index="0"
+                                            id="wcf_shipping_method_0_flat_rate1" value="flat_rate:1"
+                                            class="shipping_method" checked="checked">
+                                        <label for="wcf_shipping_method_0_flat_rate1">ঢাকার ভিতরে: <span
+                                                class="price-amount">৳80.00</span></label>
+                                    </li>
+                                    <li>
+                                        <input type="radio" name="shipping_method[0]" data-index="0"
+                                            id="wcf_shipping_method_0_flat_rate2" value="flat_rate:2"
+                                            class="shipping_method">
+                                        <label for="wcf_shipping_method_0_flat_rate2">ঢাকার বাইরে: <span
+                                                class="price-amount">৳120.00</span></label>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Payment & Submit -->
+                            <div id="payment" class="woocommerce-checkout-payment">
+                                <div class="form-row place-order">
+                                    <button type="submit" class="button alt btn-primary btn-block"
+                                        name="woocommerce_checkout_place_order" id="place_order"
+                                        value="অর্ডার কনফার্ম করুন">অর্ডার কনফার্ম করুন</button>
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container text-center">
+            <p>© 2025 NEXOVA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Essential Scripts -->
+    <script src="js/premium-script.js" defer></script>
+
+    <script>
+        // Custom script to handle size selection styling for cart page
+        document.querySelectorAll('.size-options input').forEach(input => {
+            input.addEventListener('change', function () {
+                document.querySelectorAll('.size-options label').forEach(l => l.classList.remove('selected'));
+                if (this.checked) {
+                    document.querySelector(`label[for="${this.id}"]`).classList.add('selected');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
